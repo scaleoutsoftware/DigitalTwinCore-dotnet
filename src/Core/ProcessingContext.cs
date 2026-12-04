@@ -176,5 +176,15 @@ namespace Scaleout.Modules.DigitalTwin.Abstractions
         /// The timestamp is measured in milliseconds since 00:00:00 UTC on 1 January 1970.
         /// </remarks>
         public abstract long ScenarioTimestampMs { get; }
+
+        /// <summary>
+        /// Sends a command to a digital twin instance.
+        /// </summary>
+        /// <param name="targetTwinModel">Digital twin model name.</param>
+        /// <param name="targetTwinId">Digital twin identifier.</param>
+        /// <param name="commandName">The name of the command to send.</param>
+        /// <param name="commandJsonBytes">The command data to be sent (a JSON object serialized as a utf-8 encoded byte array).</param>
+        /// <returns>The task object representing the asynchronous operation.</returns>
+        public abstract Task SendCommandAsync(string targetTwinModel, string targetTwinId, string commandName, byte[] commandJsonBytes);
     }
 }

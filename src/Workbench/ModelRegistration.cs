@@ -48,5 +48,6 @@ namespace Scaleout.DigitalTwin.Workbench
         public abstract Task<SimProcessingResult> ProcessModelAsync(InstanceRegistration instanceRegistration, DateTimeOffset simulationTime, int messageDepth, ILogger? logger = null);
         public abstract Task<ProcessingResult> ProcessMessageAsync(InstanceRegistration instanceRegistration, byte[] msgBytes, int messageDepth, ILogger? logger = null);
         public abstract Task<InstanceRegistration> CreateNewInitializedInstanceAsync(string instanceId, InstanceRegistration? dataSource, ILogger logger);
+        public abstract Task<ProcessingResult> ProcessCommandAsync(InstanceRegistration instanceRegistration, string commandName, byte[] commandJsonBytes, int messageDepth, ILogger? logger = null);
     }
 }

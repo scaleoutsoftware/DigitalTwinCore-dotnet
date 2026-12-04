@@ -40,6 +40,22 @@ namespace Scaleout.Modules.DigitalTwin.Abstractions
         /// no updates are needed.</returns>
         public abstract Task<ProcessingResult> ProcessMessageAsync(ProcessingContext<TDigitalTwin> context, TDigitalTwin digitalTwin, byte[] msgBytes);
 
+        /// <summary>
+        /// Processes a command and returns whether to update the associated digital twin instance.
+        /// </summary>
+        /// <param name="context">The digital twin processing context.</param>
+        /// <param name="digitalTwin">The target digital twin object.</param>
+        /// <param name="commandName">The name of the command to be processed.</param>
+        /// <param name="commandJsonBytes">The command data to be processed (a JSON object serialized as a utf-8 encoded byte array).</param>
+        /// <returns><see cref="ProcessingResult.DoUpdate"/> when the digital twin
+        /// object and the list of processed commands need to be updated and <see cref="ProcessingResult.NoUpdate"/> when
+        /// no updates are needed.</returns>
+        /// <exception cref="NotSupportedException"></exception>
+        public virtual Task<ProcessingResult> ProcessCommandAsync(ProcessingContext<TDigitalTwin> context, TDigitalTwin digitalTwin, string commandName, byte[] commandJsonBytes)
+        {
+            throw new NotSupportedException($"The MessageProcessor for '{digitalTwin?.Model}' does not support commands. To support commands, override the ProcessCommandAsync method in the MessageProcessor implementation.");
+        }
+
 		/// <inheritdoc/>
 		internal override Type DigitalTwinModelType { get => typeof(TDigitalTwin); }
 

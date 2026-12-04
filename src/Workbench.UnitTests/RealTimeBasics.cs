@@ -104,5 +104,19 @@ namespace Scaleout.DigitalTwin.DevEnv.Tests
             Assert.True(instances.ContainsKey("Car1"));
             Assert.False(instances.ContainsKey("Car2"));
         }
+
+        [Fact]
+        public async Task SendCommandAsync()
+        {
+            RealTimeWorkbench wb = new RealTimeWorkbench();
+            var endpoint = wb.AddRealTimeModel(nameof(RealTimeCar), new RealTimeCarMessageProcessor7());
+            var cmd = new CarMessage { Speed = -1 };
+            byte[] msgBytes = System.Text.Json.JsonSerializer.SerializeToUtf8Bytes(cmd);
+            await endpoint.SendCommandAsync("Car1", "Stop", msgBytes);
+            var instances = wb.GetInstances<RealTimeCarModel>(nameof(RealTimeCar));
+            Assert.True(instances.ContainsKey("Car1"));
+            var car1 = instances["Car1"];
+            Assert.Equal(-1, car1.Speed);
+        }
     }
 }

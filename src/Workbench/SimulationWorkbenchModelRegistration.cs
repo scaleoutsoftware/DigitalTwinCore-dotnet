@@ -85,5 +85,26 @@ namespace Scaleout.DigitalTwin.Workbench
             await newInstance.InitInternalAsync(instanceId, ModelName, initContext);
             return instanceRegistration;
         }
+
+        public override async Task<ProcessingResult> ProcessCommandAsync(InstanceRegistration instanceRegistration, string commandName, byte[] commandJsonBytes, int messageDepth, ILogger? logger = null)
+        {
+            if (instanceRegistration == null) throw new ArgumentNullException(nameof(instanceRegistration));
+            InstanceRegistration<TDigitalTwin>? typedInstanceRegistration = instanceRegistration as InstanceRegistration<TDigitalTwin>;
+            if (typedInstanceRegistration == null)
+                throw new ArgumentException($"Message processor for {ModelName} is for a different digital twin type. Expected: {typeof(TDigitalTwin)}; Actual: {instanceRegistration.GetType()}");
+            if (SimulationWorkbench == null)
+                throw new InvalidOperationException($"Model {ModelName} is not registered for simulation processing.");
+
+            MessageProcessor<TDigitalTwin> processor = MessageProcessor as MessageProcessor<TDigitalTwin> ?? throw new InvalidOperationException($"Message processor for {ModelName} is not of the expected type.");
+            SimProcessingContext<TDigitalTwin> processingContext = new SimProcessingContext<TDigitalTwin>(typedInstanceRegistration, SimulationWorkbench, messageDepth, logger);
+            ProcessingResult result = await processor.ProcessCommandAsync(processingContext, typedInstanceRegistration.DigitalTwinInstance, commandName, commandJsonBytes);
+            if (result == ProcessingResult.Remove)
+            {
+                // Remove the instance from the model:
+                SimulationWorkbench.Instances[ModelName].Remove(typedInstanceRegistration.DigitalTwinInstance.Id, out var _);
+                // TODO: Need to cleanup timers?
+            }
+            return result;
+        }
     }
 }

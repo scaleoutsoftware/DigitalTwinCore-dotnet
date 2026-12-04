@@ -111,6 +111,23 @@ namespace Scaleout.DigitalTwin.Workbench
 
         }
 
+        public async Task SendCommandAsync(string digitalTwinId, string commandName, byte[] commandJsonBytes)
+        {
+            if (digitalTwinId == null) throw new ArgumentNullException(nameof(digitalTwinId));
+            if (commandJsonBytes == null) throw new ArgumentNullException(nameof(commandJsonBytes));
+
+            var instanceRegistration = _modelInstances.GetOrAdd(digitalTwinId, key =>
+            {
+                return _registration.CreateNewInitializedInstanceAsync(digitalTwinId, null, _logger).GetAwaiter().GetResult();
+            });
+
+            await instanceRegistration.ModelRegistration.ProcessCommandAsync(instanceRegistration,
+                                                                                commandName,
+                                                                                commandJsonBytes,
+                                                                                0,
+                                                                                _logger);
+        }
+
         public ISharedData SharedModelData => _registration.SharedModelData;
 
         public ISharedData SharedGlobalData => _workbench.SharedGlobalData;

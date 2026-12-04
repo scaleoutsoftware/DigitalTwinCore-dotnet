@@ -117,4 +117,28 @@ namespace Scaleout.DigitalTwin.DevEnv.Tests.RealTimeCar
                 return Task.FromResult(ProcessingResult.DoUpdate);
         }
     }
+
+    public class RealTimeCarMessageProcessor7 : MessageProcessor<RealTimeCarModel>
+    {
+        public override Task<ProcessingResult> ProcessMessageAsync(ProcessingContext<RealTimeCarModel> context, RealTimeCarModel digitalTwin, byte[] msgBytes)
+        {
+            CarMessage? carMsg = System.Text.Json.JsonSerializer.Deserialize<CarMessage>(msgBytes);
+            Assert.NotNull(carMsg);
+            if (carMsg.Speed == 42)
+                return Task.FromResult(ProcessingResult.Remove);
+            else
+                return Task.FromResult(ProcessingResult.DoUpdate);
+        }
+
+        public override Task<ProcessingResult> ProcessCommandAsync(ProcessingContext<RealTimeCarModel> context, RealTimeCarModel digitalTwin, string commandName, byte[] commandJsonBytes)
+        {
+            Assert.Equal("Stop", commandName);
+            CarMessage? carCmd = System.Text.Json.JsonSerializer.Deserialize<CarMessage>(commandJsonBytes);
+            Assert.NotNull(carCmd);
+            Assert.Equal(-1, carCmd.Speed);
+
+            digitalTwin.Speed = carCmd.Speed;
+            return Task.FromResult(ProcessingResult.DoUpdate);
+        }
+    }
 }

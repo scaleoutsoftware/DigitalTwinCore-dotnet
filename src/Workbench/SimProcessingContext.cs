@@ -286,6 +286,45 @@ namespace Scaleout.DigitalTwin.Workbench
 
         }
 
+        public async override Task SendCommandAsync(string targetTwinModel, string targetTwinId, string commandName, byte[] commandJsonBytes)
+        {
+            if (commandJsonBytes == null)
+                throw new ArgumentNullException(nameof(commandJsonBytes));
+
+            // Undocumented feature of the real ProcessingContextInternal class: If the targetTwinModel is null/empty,
+            // assuming we're sending a command to another instance in the same model.
+            if (string.IsNullOrEmpty(targetTwinModel))
+                targetTwinModel = this.DigitalTwinModel;
+
+            bool foundModel = _env.Instances.TryGetValue(targetTwinModel, out var instances);
+            if (!foundModel)
+                throw new KeyNotFoundException($"Model {targetTwinModel} not found. Register it first with the {nameof(SimulationWorkbench)} before sending commands to it.");
+
+            var targetInstanceRegistration = instances.GetOrAdd(targetTwinId, key =>
+            {
+                // Create a new one:
+                bool foundModelRegistration = _env.Models.TryGetValue(targetTwinModel, out var targetModelRegistration);
+                if (!foundModel)
+                    throw new KeyNotFoundException($"Model {targetTwinModel} not found when trying to create new instance.");
+
+                var registration = targetModelRegistration.CreateNewInitializedInstanceAsync(InstanceId,
+                                                                                             dataSource: this.InstanceRegistration,
+                                                                                             _logger)
+                                                                                             .GetAwaiter().GetResult();
+                return registration;
+            });
+
+            int nextMessageDepth = _messageDepth + 1;
+            if (nextMessageDepth == MAX_MESSAGE_DEPTH)
+                throw new InvalidOperationException($"Max message depth of {MAX_MESSAGE_DEPTH} has been hit. Sending from {this.DigitalTwinModel}\\{InstanceId} to {targetTwinModel}\\{targetTwinId}");
+
+            await targetInstanceRegistration.ModelRegistration.ProcessCommandAsync(targetInstanceRegistration,
+                                                                                   commandName,
+                                                                                   commandJsonBytes,
+                                                                                   nextMessageDepth,
+                                                                                   _logger);
+        }
+
         public override Task<TimerActionResult> StartTimerAsync(string timerName, TimeSpan interval, TimerType type, TimerAsyncHandler<TDigitalTwin> timerCallback)
         {
             if (timerName == null) throw new ArgumentNullException(nameof(timerName));

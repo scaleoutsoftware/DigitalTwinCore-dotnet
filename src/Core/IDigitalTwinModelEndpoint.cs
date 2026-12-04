@@ -42,6 +42,15 @@ namespace Scaleout.Modules.DigitalTwin.Abstractions
         Task SendAsync(string digitalTwinId, byte[] message);
 
         /// <summary>
+        /// Sends a JSON serialized command to a digital twin instance.
+        /// </summary>
+        /// <param name="digitalTwinId">ID of the digital twin instance.</param>
+        /// <param name="commandName">Name of the command.</param>
+        /// <param name="commandJsonBytes">Serialized command.</param>
+        /// <returns>The task object representing the asynchronous operation.</returns>
+        Task SendCommandAsync(string digitalTwinId, string commandName, byte[] commandJsonBytes);
+
+        /// <summary>
         /// Creates a new digital twin instance.
         /// </summary>
         /// <param name="digitalTwinId">ID of the digital twin instance.</param>
