@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/new/development/apiSpec/new?filename=Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1.md&amp;value=---%0Auid%3A%20Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext%601%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="docfx:docurl" content="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/new/master/apiSpec/new?filename=Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1.md&amp;value=---%0Auid%3A%20Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext%601%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -89,7 +89,7 @@
 
 
   <h1 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1" class="text-break">
-Class ProcessingContext&lt;TDigitalTwin&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L30"><i class="bi bi-code-slash"></i></a>
+Class ProcessingContext&lt;TDigitalTwin&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L31"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -164,7 +164,7 @@ are originated from.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_AnomalyDetectionProviders" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.AnomalyDetectionProviders">
   AnomalyDetectionProviders
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L106"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L107"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the collection of registered anomaly detection providers the model has access to.</p>
@@ -196,7 +196,7 @@ are originated from.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_AzureDigitalTwinsProvider" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.AzureDigitalTwinsProvider">
   AzureDigitalTwinsProvider
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L101"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L102"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns a reference to registered AzureDigitalTwins provider the model is using.
@@ -231,7 +231,7 @@ Digital Twins service, and the model must be configured to use it in appsettings
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_DigitalTwinModel" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.DigitalTwinModel">
   DigitalTwinModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Digital twin model name.</p>
@@ -259,11 +259,78 @@ Digital Twins service, and the model must be configured to use it in appsettings
 
 
 
+  <a id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioParameters_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters*"></a>
+
+  <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioParameters" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters">
+  ScenarioParameters
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L170"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets scenario parameters as a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.nodes.jsonobject">JsonObject</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract JsonObject ScenarioParameters { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.nodes.jsonobject">JsonObject</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioTimestampMs_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs*"></a>
+
+  <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioTimestampMs" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs">
+  ScenarioTimestampMs
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Timestamp for the version identifier, or -1 if a scenario has never been issued.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract long ScenarioTimestampMs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioTimestampMs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The timestamp is measured in milliseconds since 00:00:00 UTC on 1 January 1970.</p>
+</div>
+
+
+
+
   <a id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SharedGlobalData_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SharedGlobalData*"></a>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SharedGlobalData" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SharedGlobalData">
   SharedGlobalData
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L156"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L157"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets an <a class="xref" href="Scaleout.Modules.DigitalTwin.Abstractions.ISharedData.html">ISharedData</a> instance for accessing objects
@@ -296,7 +363,7 @@ that are shared globally between all models.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SharedModelData" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SharedModelData">
   SharedModelData
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L150"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L151"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets an <a class="xref" href="Scaleout.Modules.DigitalTwin.Abstractions.ISharedData.html">ISharedData</a> instance for accessing shared objects
@@ -329,7 +396,7 @@ that are associated with the model being processed.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SimulationController" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SimulationController">
   SimulationController
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L135"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L136"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the <a class="xref" href="Scaleout.Modules.DigitalTwin.Abstractions.ISimulationController.html">ISimulationController</a> interface to control
@@ -367,7 +434,7 @@ all aspects of model simulation.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_GetCurrentTime" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.GetCurrentTime">
   GetCurrentTime()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L145"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the current time in UTC. If model simulation is active the method
@@ -403,7 +470,7 @@ simulation time if simulation process is active.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_LogMessageAsync_Scaleout_Modules_DigitalTwin_Abstractions_LogSeverity_System_String_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.LogMessageAsync(Scaleout.Modules.DigitalTwin.Abstractions.LogSeverity,System.String)">
   LogMessageAsync(LogSeverity, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L85"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L86"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Logs a message that is visible in the ScaleOut Digital Twins UI.</p>
@@ -445,7 +512,7 @@ simulation time if simulation process is active.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_RemoveRealTimeTwinAsync_System_String_System_String_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.RemoveRealTimeTwinAsync(System.String,System.String)">
   RemoveRealTimeTwinAsync(string, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L164"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L165"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deletes a real-time twin instance.</p>
@@ -487,7 +554,7 @@ simulation time if simulation process is active.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendAlertAsync_Scaleout_Modules_DigitalTwin_Abstractions_AlertMessage_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendAlertAsync(Scaleout.Modules.DigitalTwin.Abstractions.AlertMessage)">
   SendAlertAsync(AlertMessage)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L94"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sends an alert using the alerting provider that is associated with the
@@ -523,11 +590,59 @@ digital twin model.</p>
 
 
 
+  <a id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendCommandAsync_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync*"></a>
+
+  <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendCommandAsync_System_String_System_String_System_String_System_Byte___" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync(System.String,System.String,System.String,System.Byte[])">
+  SendCommandAsync(string, string, string, byte[])
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L188"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sends a command to a digital twin instance.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract Task SendCommandAsync(string targetTwinModel, string targetTwinId, string commandName, byte[] commandJsonBytes)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>targetTwinModel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Digital twin model name.</p>
+</dd>
+    <dt><code>targetTwinId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Digital twin identifier.</p>
+</dd>
+    <dt><code>commandName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the command to send.</p>
+</dd>
+    <dt><code>commandJsonBytes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd><p>The command data to be sent (a JSON object serialized as a utf-8 encoded byte array).</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd><p>The task object representing the asynchronous operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToDataSourceAsync_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToDataSourceAsync*"></a>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToDataSourceAsync_System_Byte___" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToDataSourceAsync(System.Byte[])">
   SendToDataSourceAsync(byte[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L45"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sends a message back to a data source origination point (e.g. IoT device). When sending
@@ -568,7 +683,7 @@ must be JSON encoded.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToDataSourceAsync_System_Collections_Generic_IEnumerable_System_Byte____" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToDataSourceAsync(System.Collections.Generic.IEnumerable{System.Byte[]})">
   SendToDataSourceAsync(IEnumerable&lt;byte[]&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sends a list of messages back to a data source origination point (e.g. IoT device).
@@ -609,7 +724,7 @@ must be JSON encoded.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToTwinAsync_System_String_System_String_System_Byte___" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToTwinAsync(System.String,System.String,System.Byte[])">
   SendToTwinAsync(string, string, byte[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L64"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L65"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sends message to a different digital twin in twin's hierarchy.</p>
@@ -654,7 +769,7 @@ must be JSON encoded.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToTwinAsync_System_String_System_String_System_Collections_Generic_IEnumerable_System_Byte____" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToTwinAsync(System.String,System.String,System.Collections.Generic.IEnumerable{System.Byte[]})">
   SendToTwinAsync(string, string, IEnumerable&lt;byte[]&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L75"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L76"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sends a list of messages to a different digital twin in twin's hierarchy.</p>
@@ -699,7 +814,7 @@ must be JSON encoded.</p>
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_StartTimerAsync_System_String_System_TimeSpan_Scaleout_Modules_DigitalTwin_Abstractions_TimerType_Scaleout_Modules_DigitalTwin_Abstractions_TimerAsyncHandler__0__" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.StartTimerAsync(System.String,System.TimeSpan,Scaleout.Modules.DigitalTwin.Abstractions.TimerType,Scaleout.Modules.DigitalTwin.Abstractions.TimerAsyncHandler{`0})">
   StartTimerAsync(string, TimeSpan, TimerType, TimerAsyncHandler&lt;TDigitalTwin&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L118"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L119"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Starts a new timer for the digital twin whose message is currently being processed.</p>
@@ -749,7 +864,7 @@ error codes is returned: <a class="xref" href="Scaleout.Modules.DigitalTwin.Abst
 
   <h3 id="Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_StopTimerAsync_System_String_" data-uid="Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.StopTimerAsync(System.String)">
   StopTimerAsync(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L128"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L129"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Stops the specified timer.</p>
@@ -790,7 +905,7 @@ error codes is returned: <a class="xref" href="Scaleout.Modules.DigitalTwin.Abst
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/development/src/Core/ProcessingContext.cs/#L30" class="edit-link">Edit this page</a>
+          <a href="https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet/blob/master/src/Core/ProcessingContext.cs/#L31" class="edit-link">Edit this page</a>
         </div>
 
 

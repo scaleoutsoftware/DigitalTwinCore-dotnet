@@ -18,7 +18,7 @@
     <PackageIcon>ScaleOutDigitalTwins-Logo-128x128@2x.png</PackageIcon>
     <RepositoryUrl>https://github.com/scaleoutsoftware/DigitalTwinCore-dotnet</RepositoryUrl>
     <PackageTags>scaleout dt digitaltwin digital twin workbench</PackageTags>
-    <PackageReleaseNotes>Fixes InvalidOperationException that was thrown from the WorkBench's ProcessingContext.SendToDataSourceAsync() when a RealTime twin that was created outside of a simulation tries calling SendToDataSourceAsync() when running under simulation.</PackageReleaseNotes>
+    <PackageReleaseNotes>Updated to reference latest Scaleout.Modules.DigitalTwin.Abstractions assembly. Adds workbench support for sending commands.</PackageReleaseNotes>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>

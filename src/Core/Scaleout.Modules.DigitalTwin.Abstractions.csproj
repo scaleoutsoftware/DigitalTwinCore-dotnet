@@ -19,7 +19,7 @@
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
     <PackageIcon>ScaleOutDigitalTwins-Logo-128x128@2x.png</PackageIcon>
     <PackageTags>scaleout digital twin core</PackageTags>
-    <PackageReleaseNotes>Changes type of ProcessingContext.AnomalyDetectionProviders property from Dictionary to IReadOnlyDictionary</PackageReleaseNotes>
+    <PackageReleaseNotes>Adds new ProcessCommandAsync() method to MessageProcessor base class to support command processing.</PackageReleaseNotes>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <Title>ScaleOut DigitalTwin Builder™ Core Types</Title>
     <PackageReadmeFile>README.md</PackageReadmeFile>

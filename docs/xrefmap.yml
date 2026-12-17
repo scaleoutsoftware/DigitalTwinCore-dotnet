@@ -207,6 +207,22 @@ references:
   isSpec: "True"
   fullName: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.PostedAlerts
   nameWithType: RealTimeWorkbench.PostedAlerts
+- uid: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  name: SetScenarioParameters(JsonObject?)
+  href: api/Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.html#Scaleout_DigitalTwin_Workbench_RealTimeWorkbench_SetScenarioParameters_System_Text_Json_Nodes_JsonObject_
+  commentId: M:Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  name.vb: SetScenarioParameters(JsonObject)
+  fullName: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject?)
+  fullName.vb: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  nameWithType: RealTimeWorkbench.SetScenarioParameters(JsonObject?)
+  nameWithType.vb: RealTimeWorkbench.SetScenarioParameters(JsonObject)
+- uid: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters*
+  name: SetScenarioParameters
+  href: api/Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.html#Scaleout_DigitalTwin_Workbench_RealTimeWorkbench_SetScenarioParameters_
+  commentId: Overload:Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters
+  isSpec: "True"
+  fullName: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SetScenarioParameters
+  nameWithType: RealTimeWorkbench.SetScenarioParameters
 - uid: Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.SharedGlobalData
   name: SharedGlobalData
   href: api/Scaleout.DigitalTwin.Workbench.RealTimeWorkbench.html#Scaleout_DigitalTwin_Workbench_RealTimeWorkbench_SharedGlobalData
@@ -490,6 +506,22 @@ references:
   isSpec: "True"
   fullName: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.RunSimulationAsync
   nameWithType: SimulationWorkbench.RunSimulationAsync
+- uid: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  name: SetScenarioParameters(JsonObject?)
+  href: api/Scaleout.DigitalTwin.Workbench.SimulationWorkbench.html#Scaleout_DigitalTwin_Workbench_SimulationWorkbench_SetScenarioParameters_System_Text_Json_Nodes_JsonObject_
+  commentId: M:Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  name.vb: SetScenarioParameters(JsonObject)
+  fullName: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject?)
+  fullName.vb: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters(System.Text.Json.Nodes.JsonObject)
+  nameWithType: SimulationWorkbench.SetScenarioParameters(JsonObject?)
+  nameWithType.vb: SimulationWorkbench.SetScenarioParameters(JsonObject)
+- uid: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters*
+  name: SetScenarioParameters
+  href: api/Scaleout.DigitalTwin.Workbench.SimulationWorkbench.html#Scaleout_DigitalTwin_Workbench_SimulationWorkbench_SetScenarioParameters_
+  commentId: Overload:Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters
+  isSpec: "True"
+  fullName: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SetScenarioParameters
+  nameWithType: SimulationWorkbench.SetScenarioParameters
 - uid: Scaleout.DigitalTwin.Workbench.SimulationWorkbench.SharedGlobalData
   name: SharedGlobalData
   href: api/Scaleout.DigitalTwin.Workbench.SimulationWorkbench.html#Scaleout_DigitalTwin_Workbench_SimulationWorkbench_SharedGlobalData
@@ -1540,6 +1572,22 @@ references:
   isSpec: "True"
   fullName: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendAsync
   nameWithType: IDigitalTwinModelEndpoint.SendAsync
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync(System.String,System.String,System.Byte[])
+  name: SendCommandAsync(string, string, byte[])
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.html#Scaleout_Modules_DigitalTwin_Abstractions_IDigitalTwinModelEndpoint_SendCommandAsync_System_String_System_String_System_Byte___
+  commentId: M:Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync(System.String,System.String,System.Byte[])
+  name.vb: SendCommandAsync(String, String, Byte())
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync(string, string, byte[])
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync(String, String, Byte())
+  nameWithType: IDigitalTwinModelEndpoint.SendCommandAsync(string, string, byte[])
+  nameWithType.vb: IDigitalTwinModelEndpoint.SendCommandAsync(String, String, Byte())
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync*
+  name: SendCommandAsync
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.html#Scaleout_Modules_DigitalTwin_Abstractions_IDigitalTwinModelEndpoint_SendCommandAsync_
+  commentId: Overload:Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync
+  isSpec: "True"
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SendCommandAsync
+  nameWithType: IDigitalTwinModelEndpoint.SendCommandAsync
 - uid: Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.SharedGlobalData
   name: SharedGlobalData
   href: api/Scaleout.Modules.DigitalTwin.Abstractions.IDigitalTwinModelEndpoint.html#Scaleout_Modules_DigitalTwin_Abstractions_IDigitalTwinModelEndpoint_SharedGlobalData
@@ -2206,6 +2254,24 @@ references:
   fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor(Of TDigitalTwin)
   nameWithType: MessageProcessor<TDigitalTwin>
   nameWithType.vb: MessageProcessor(Of TDigitalTwin)
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor`1.ProcessCommandAsync(Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext{`0},`0,System.String,System.Byte[])
+  name: ProcessCommandAsync(ProcessingContext<TDigitalTwin>, TDigitalTwin, string, byte[])
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor-1.html#Scaleout_Modules_DigitalTwin_Abstractions_MessageProcessor_1_ProcessCommandAsync_Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext__0___0_System_String_System_Byte___
+  commentId: M:Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor`1.ProcessCommandAsync(Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext{`0},`0,System.String,System.Byte[])
+  name.vb: ProcessCommandAsync(ProcessingContext(Of TDigitalTwin), TDigitalTwin, String, Byte())
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor<TDigitalTwin>.ProcessCommandAsync(Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>, TDigitalTwin, string, byte[])
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor(Of TDigitalTwin).ProcessCommandAsync(Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin), TDigitalTwin, String, Byte())
+  nameWithType: MessageProcessor<TDigitalTwin>.ProcessCommandAsync(ProcessingContext<TDigitalTwin>, TDigitalTwin, string, byte[])
+  nameWithType.vb: MessageProcessor(Of TDigitalTwin).ProcessCommandAsync(ProcessingContext(Of TDigitalTwin), TDigitalTwin, String, Byte())
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor`1.ProcessCommandAsync*
+  name: ProcessCommandAsync
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor-1.html#Scaleout_Modules_DigitalTwin_Abstractions_MessageProcessor_1_ProcessCommandAsync_
+  commentId: Overload:Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor`1.ProcessCommandAsync
+  isSpec: "True"
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor<TDigitalTwin>.ProcessCommandAsync
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor(Of TDigitalTwin).ProcessCommandAsync
+  nameWithType: MessageProcessor<TDigitalTwin>.ProcessCommandAsync
+  nameWithType.vb: MessageProcessor(Of TDigitalTwin).ProcessCommandAsync
 - uid: Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor`1.ProcessMessageAsync(Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext{`0},`0,System.Byte[])
   name: ProcessMessageAsync(ProcessingContext<TDigitalTwin>, TDigitalTwin, byte[])
   href: api/Scaleout.Modules.DigitalTwin.Abstractions.MessageProcessor-1.html#Scaleout_Modules_DigitalTwin_Abstractions_MessageProcessor_1_ProcessMessageAsync_Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext__0___0_System_Byte___
@@ -2337,6 +2403,40 @@ references:
   fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).RemoveRealTimeTwinAsync
   nameWithType: ProcessingContext<TDigitalTwin>.RemoveRealTimeTwinAsync
   nameWithType.vb: ProcessingContext(Of TDigitalTwin).RemoveRealTimeTwinAsync
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters
+  name: ScenarioParameters
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioParameters
+  commentId: P:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.ScenarioParameters
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).ScenarioParameters
+  nameWithType: ProcessingContext<TDigitalTwin>.ScenarioParameters
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).ScenarioParameters
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters*
+  name: ScenarioParameters
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioParameters_
+  commentId: Overload:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioParameters
+  isSpec: "True"
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.ScenarioParameters
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).ScenarioParameters
+  nameWithType: ProcessingContext<TDigitalTwin>.ScenarioParameters
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).ScenarioParameters
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs
+  name: ScenarioTimestampMs
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioTimestampMs
+  commentId: P:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.ScenarioTimestampMs
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).ScenarioTimestampMs
+  nameWithType: ProcessingContext<TDigitalTwin>.ScenarioTimestampMs
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).ScenarioTimestampMs
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs*
+  name: ScenarioTimestampMs
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_ScenarioTimestampMs_
+  commentId: Overload:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.ScenarioTimestampMs
+  isSpec: "True"
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.ScenarioTimestampMs
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).ScenarioTimestampMs
+  nameWithType: ProcessingContext<TDigitalTwin>.ScenarioTimestampMs
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).ScenarioTimestampMs
 - uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendAlertAsync(Scaleout.Modules.DigitalTwin.Abstractions.AlertMessage)
   name: SendAlertAsync(AlertMessage)
   href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendAlertAsync_Scaleout_Modules_DigitalTwin_Abstractions_AlertMessage_
@@ -2354,6 +2454,24 @@ references:
   fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).SendAlertAsync
   nameWithType: ProcessingContext<TDigitalTwin>.SendAlertAsync
   nameWithType.vb: ProcessingContext(Of TDigitalTwin).SendAlertAsync
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync(System.String,System.String,System.String,System.Byte[])
+  name: SendCommandAsync(string, string, string, byte[])
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendCommandAsync_System_String_System_String_System_String_System_Byte___
+  commentId: M:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync(System.String,System.String,System.String,System.Byte[])
+  name.vb: SendCommandAsync(String, String, String, Byte())
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.SendCommandAsync(string, string, string, byte[])
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).SendCommandAsync(String, String, String, Byte())
+  nameWithType: ProcessingContext<TDigitalTwin>.SendCommandAsync(string, string, string, byte[])
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).SendCommandAsync(String, String, String, Byte())
+- uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync*
+  name: SendCommandAsync
+  href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendCommandAsync_
+  commentId: Overload:Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendCommandAsync
+  isSpec: "True"
+  fullName: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext<TDigitalTwin>.SendCommandAsync
+  fullName.vb: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext(Of TDigitalTwin).SendCommandAsync
+  nameWithType: ProcessingContext<TDigitalTwin>.SendCommandAsync
+  nameWithType.vb: ProcessingContext(Of TDigitalTwin).SendCommandAsync
 - uid: Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext`1.SendToDataSourceAsync(System.Byte[])
   name: SendToDataSourceAsync(byte[])
   href: api/Scaleout.Modules.DigitalTwin.Abstractions.ProcessingContext-1.html#Scaleout_Modules_DigitalTwin_Abstractions_ProcessingContext_1_SendToDataSourceAsync_System_Byte___
